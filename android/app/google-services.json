@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "206875859214",
+    "firebase_url": "https://classpulse-b9b88-default-rtdb.firebaseio.com",
+    "project_id": "classpulse-b9b88",
+    "storage_bucket": "classpulse-b9b88.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:206875859214:android:3e1e22d1663c1b9b171f5f",
+        "android_client_info": {
+          "package_name": "com.example.classpulse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIDokAp7Bf80uFK3uA8PAhkoXGlLy1OGo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:206875859214:android:107bb0cfaa8753dc171f5f",
+        "android_client_info": {
+          "package_name": "com.example.classpulse_final"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIDokAp7Bf80uFK3uA8PAhkoXGlLy1OGo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:206875859214:android:fbfb2dae9484a7c4171f5f",
+        "android_client_info": {
+          "package_name": "com.example.classpulse_new"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIDokAp7Bf80uFK3uA8PAhkoXGlLy1OGo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
